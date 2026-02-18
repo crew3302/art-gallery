@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Starry Night - Art Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #222;
+            color: #fff;
+            padding: 20px 0 10px 0;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #ffd700;
+        }
+        h2 {
+            text-align: center;
+            margin-top: 30px;
+        }
+        .artwork-card {
+            background: #fff;
+            max-width: 500px;
+            margin: 30px auto;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            padding: 30px 30px 20px 30px;
+            text-align: center;
+        }
+        .artwork-card img {
+            border-radius: 8px;
+            box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+        }
+        .artwork-card p {
+            font-size: 1.1em;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 18px;
+            color: #222;
+            background: #ffd700;
+            padding: 8px 18px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+        .back-link:hover {
+            background: #e6c200;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Art Gallery</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <div class="artwork-card">
+        <h2>Artwork: Starry Night</h2>
+        <img src="images/art1.jpg" alt="Starry Night" width="400" height="300">
+        <p><strong>Artist:</strong> Vincent van Gogh</p>
+        <p><strong>Description:</strong> One of the most recognized pieces of art in the world, Starry Night depicts a swirling night sky over a quiet town, painted in 1889.</p>
+        <a class="back-link" href="gallery.html">Back to Gallery</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Art Gallery - Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #222;
+            color: #fff;
+            padding: 20px 0 10px 0;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #ffd700;
+        }
+        h2 {
+            text-align: center;
+            margin-top: 30px;
+        }
+        .gallery-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin: 30px auto 0 auto;
+            max-width: 1100px;
+        }
+        .gallery-card {
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            padding: 18px 18px 10px 18px;
+            text-align: center;
+            width: 230px;
+            transition: transform 0.2s;
+        }
+        .gallery-card:hover {
+            transform: translateY(-6px) scale(1.03);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.13);
+        }
+        .gallery-card img {
+            border-radius: 8px;
+            box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+        }
+        .gallery-card-title {
+            margin-top: 10px;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #222;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Art Gallery</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <h2>Gallery</h2>
+    <div class="gallery-container">
+        <div class="gallery-card">
+            <a href="artwork1.html"><img src="images/art1.jpg" alt="Starry Night" width="200" height="150"></a>
+            <div class="gallery-card-title">Starry Night</div>
+        </div>
+        <div class="gallery-card">
+            <a href="artwork2.html"><img src="images/art2.jpg" alt="The Persistence of Memory" width="200" height="150"></a>
+            <div class="gallery-card-title">The Persistence of Memory</div>
+        </div>
+        <div class="gallery-card">
+            <a href="artwork3.html"><img src="images/art3.jpg" alt="The Scream" width="200" height="150"></a>
+            <div class="gallery-card-title">The Scream</div>
+        </div>
+        <div class="gallery-card">
+            <a href="artwork4.html"><img src="images/art4.jpg" alt="Girl with a Pearl Earring" width="200" height="150"></a>
+            <div class="gallery-card-title">Girl with a Pearl Earring</div>
+        </div>
+    </div>
+</body>
+</html>
